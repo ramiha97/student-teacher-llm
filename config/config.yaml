@@ -1,0 +1,13 @@
+data_dir: data
+model_dir: models/phi-2-finetuned
+log_dir: logs
+model_name: microsoft/phi-2
+openai_model: gpt-4
+schema_fields:
+  - name
+  - birth_year
+  - location
+  - profession
+  - organization
+batch_size: 2
+epochs: 3
